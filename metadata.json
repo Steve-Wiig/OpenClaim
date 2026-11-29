@@ -1,0 +1,6 @@
+{
+  "name": "OpenClaim",
+  "description": "Open-source insurance claims administration, auto-adjudication, benefit plan, and X12 837/835 EDI workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
